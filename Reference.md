@@ -1,0 +1,2 @@
+- [Knowledge Base](https://kb.tabletopsimulator.com/)
+- [APIs](https://api.tabletopsimulator.com/)
