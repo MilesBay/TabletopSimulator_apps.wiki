@@ -1,5 +1,12 @@
-- TTS Deck Editor (built-in tool with TTS Game)
-  - create deck (page pngs / card back) from single card iteratively [example video](https://youtu.be/kxdpuOMqQ9Q?t=172),
-  - save to cloud or local [example video](https://youtu.be/kxdpuOMqQ9Q?t=260),
+- TTS Deck Editor (a built-in tool with TTS Game)
+  - create deck (page pngs / card back) from single card iteratively [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=172),
+  - save to cloud or local [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=260),
   - custom deck (eg. default deck size)
 
+- TTS (Game itself)
+  - note: use `Modding` -> `Scripting` -> `Save & Play` to save current change
+  - add name & description to the card [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=380)
+  - 
+
+- Card Naming Tool (a tool to extend card naming, available in workshop [(url)](https://steamcommunity.com/sharedfiles/filedetails/?id=1078337949))
+  - recognize card name & description [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=465)
