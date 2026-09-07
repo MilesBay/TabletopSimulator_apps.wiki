@@ -1,3 +1,5 @@
+## building game
+
 - TTS Deck Editor (a built-in tool with TTS Game)
   - create deck (page pngs / card back) from single card iteratively [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=172),
   - save to cloud or local [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=260),
@@ -12,3 +14,10 @@
 
 - Card Naming Tool (a tool to extend card naming, available in workshop [(url)](https://steamcommunity.com/sharedfiles/filedetails/?id=1078337949))
   - recognize card name & description [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=465)
+
+
+## programming
+
+- knowledge base doc  [tts_kb.md](https://github.com/user-attachments/files/31925083/tts_kb.md)
+- api doc  [tts_api.md](https://github.com/user-attachments/files/31925091/tts_api.md)
+- a tool to combine docs into one doc [(url)](https://gist.github.com/MilesBay/72c9fc4f4acc5bc5972b5b0f90b1c2f9)
