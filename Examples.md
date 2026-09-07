@@ -1,0 +1,1 @@
+- [Linking a button to a die by script](https://youtu.be/-cVx8zOL4gc?si=mViugVG1IbMA7uaI)
