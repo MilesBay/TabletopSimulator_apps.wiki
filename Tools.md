@@ -1,4 +1,4 @@
 - TTS Deck Editor (build in tool)
-  - create deck (page pngs) from cards iteratively [example video](https://youtu.be/kxdpuOMqQ9Q?t=172),
-  - save to cloud or local [example link](https://youtu.be/kxdpuOMqQ9Q?t=260),
+  - create deck (page pngs / card back) from single card iteratively [example video](https://youtu.be/kxdpuOMqQ9Q?t=172),
+  - save to cloud or local [example video](https://youtu.be/kxdpuOMqQ9Q?t=260),
 
