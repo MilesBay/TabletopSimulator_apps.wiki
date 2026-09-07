@@ -6,7 +6,9 @@
 - TTS (Game itself)
   - note: use `Modding` -> `Scripting` -> `Save & Play` to save current change
   - add name & description to the card [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=380)
-  - 
+  - use bag (object) to contain objects like dice, rulebooks, and so on.
+  - custom 3d model [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=600)
+  - settings like `Disable Unused hand` to protect touch other user's region (slot)
 
 - Card Naming Tool (a tool to extend card naming, available in workshop [(url)](https://steamcommunity.com/sharedfiles/filedetails/?id=1078337949))
   - recognize card name & description [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=465)
