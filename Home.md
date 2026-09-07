@@ -1,6 +1,6 @@
 Contents
 
-- [references](https://github.com/MilesBay/TabletopSimulator_apps/wiki/Reference)
+- [References](https://github.com/MilesBay/TabletopSimulator_apps/wiki/References)
 - tools
-- examples
+- [Examples](https://github.com/MilesBay/TabletopSimulator_apps/wiki/Examples)
 - projects
