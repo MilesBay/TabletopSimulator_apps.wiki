@@ -6,7 +6,7 @@
   - custom deck (eg. default deck size)
 
 - TTS (Game itself)
-  - note: `Modding` -> `Scripting` -> `Save & Play` is useful to refresh the change
+  - note: `Modding` -> `Scripting` -> `Save & Play` is useful to play the change on the fly
   - add name & description to the card [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=380)
   - use bag (object) to contain objects like dice, rulebooks, and so on.
   - custom 3d model [(example video)](https://youtu.be/kxdpuOMqQ9Q?t=600)
